@@ -1,0 +1,32 @@
+git init  
+Initializes a new Git repository.
+
+git add .  
+Stages all files for commit.
+
+git commit -m "message"  
+Saves changes to repository with a message.
+
+git branch feature  
+Creates a new branch.
+
+git switch feature  
+Switches to another branch.
+
+git merge feature  
+Merges feature branch into current branch.
+
+git log --oneline --graph --all  
+Shows commit history with branch structure.
+
+git reset --soft HEAD~1  
+Undo last commit but keep changes staged.
+
+git reset --hard HEAD~1  
+Undo last commit and delete changes.
+
+git remote add origin URL  
+Links local repo to GitHub.
+
+git push -u origin main  
+Pushes code to GitHub repository.
